@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kia Sonet Driving Stats"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Connection Status -->
+        <TextView
+            android:id="@+id/tvConnectionStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: Disconnected"
+            android:textColor="#FF5252"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Bluetooth Connect Button -->
+        <Button
+            android:id="@+id/btnConnectBt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connect Bluetooth OBD-II"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#444444"/>
+
+        <!-- Grid of stats -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="4"
+            android:layout_marginBottom="24dp">
+
+            <!-- Speed & RPM -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SPEED" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvSpeed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--- km/h" android:textColor="#4CAF50" android:textSize="22sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RPM" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvRpm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:textColor="#2196F3" android:textSize="22sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Brake & Acceleration -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ACCELERATION" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvAccel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--- %" android:textColor="#FFC107" android:textSize="20sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BRAKE" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvBrake" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:textColor="#E91E63" android:textSize="20sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Headlamps & AC -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HEADLAMPS" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvHeadlamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AC TEMP" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvAcTemp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--- °C" android:textColor="#00BCD4" android:textSize="20sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Gear & Engine Health -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp"
+                android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GEAR" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvGear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textColor="#9C27B0" android:textSize="20sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:background="#1E1E1E"
+                android:padding="12dp" android:elevation="4dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ENGINE HEALTH" android:textColor="#888888" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvHealth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:textColor="#4CAF50" android:textSize="20sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+        </GridLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Raw CAN Sniffing Logs (For Reverse Engineering)"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#000000"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/tvRawLogs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#00FF00"
+                android:textSize="12sp"
+                android:fontFamily="monospace"/>
+
+        </ScrollView>
+
+        <Button
+            android:id="@+id/btnExport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Export Logs to Text File"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#7b61ff"/>
+
+    </LinearLayout>
+</ScrollView>

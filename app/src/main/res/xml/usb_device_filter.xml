@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generic filter to intercept common USB-to-Serial chips used in ELM327 and CAN adapters -->
+    <!-- FTDI -->
+    <usb-device vendor-id="1027" product-id="24577" />
+    <usb-device vendor-id="1027" product-id="24597" />
+    <!-- Prolific -->
+    <usb-device vendor-id="1659" product-id="8963" />
+    <!-- CH340 -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="4363" product-id="29987" />
+    <!-- CP2102 -->
+    <usb-device vendor-id="4292" product-id="60000" />
+</resources>
